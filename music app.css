@@ -1,0 +1,230 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+body{
+    display: flex;
+    flex-wrap: wrap;
+}
+nav
+{
+position: relative;
+border: 2px solid black;
+height: 20px;
+word-spacing: 30px;
+padding: 5px 20px ;
+background-color: #484856;
+
+}
+
+#navigation
+{                                      
+position: sticky;
+top: 0px;
+z-index: 1000;
+
+}
+.button{
+    
+    text-decoration:none;
+    color: white;
+}
+.button:hover
+{
+    color: white;
+    border: 2px solid white;
+    background-color: red; 
+}
+#home
+{
+    position: relative;
+    display: flex;
+    align-items: center;
+    flex-direction: column;text-align: center;
+    background-image: url(./asserts/showcase.jpeg);
+    background-size: cover;
+    height: 100vh;  
+    align-items: center;
+     
+}
+#hometext
+{
+position: relative;
+top: 45%;
+color: white;
+}
+h1{
+    font-size: 70px;
+    background: linear-gradient(0.1deg, rgb(218, 203, 203), #ff2b00, #f50, #ff8000, #fa0, #ffd500, #ff0, #d4ff00, #af0, #80ff00, #5f0, #2bff00, #0f0, #00ff2b, #0f5, #00ff80, #0fa, #00ffd5, #0ff, #00d4ff, #0af, #007fff, #05f, #002bff, #00f, #2a00ff, #50f, #7f00ff, #a0f, #d400ff, #f0f, #ff00d4, #f0a, #ff0080, #f05, #ff002b, #f00);
+    -webkit-text-fill-color: transparent;
+    -webkit-background-clip: text;
+    font-family:"Pacifico", serif;
+}
+}
+h2{
+    font-size: 30px;
+}
+p{
+    display: inline-block;
+    width: 700px;
+    font-size: 20px;
+    
+
+}
+
+
+#music
+{   display: flex;
+    flex-direction: column;
+    position: relative;
+    height: 180vh;
+    text-align: center;
+    background-color: #252531;
+    color: white;
+    
+}
+
+#musiccontent
+{
+    position: relative;
+    left: 0;
+}
+button{
+    font-size: 30px;
+    border: 10px solid white;
+    background-color: red;
+    border-radius: 90px;
+    border-style: double;
+    padding: 10px 30px;
+    color: white;
+    
+}
+
+button:hover{
+    color:red;
+    border-color: red;
+    background-color: white;
+}
+#vedio{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+    height: 200vh;
+    top: 0px;
+    align-items: center;
+}
+#vediocontent{
+    display: inline;
+    text-align: center;
+    padding: 20px;
+}
+.read{
+    background-color: rgb(47, 47, 116);
+}
+.read:hover{
+    background-color: aliceblue;
+    color: rgb(47, 47, 116);
+    border-color: rgb(47, 47, 116);
+}
+#overview{
+    position: relative;
+    height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url(./asserts/section-bg.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+#overviewcontent{
+    display: block;
+    color: white;
+    text-align: center;
+    top: 50%;
+}
+#giftcards{
+    margin-top:100px ;
+    display: flex;
+    height: 70vh;
+    text-align: left;
+    padding: 10px 150px;
+}
+img[alt="card"]
+{
+    height:100%;
+    width: 100%;
+}
+.giftcardcontent
+{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+position: relative;
+width: 50%;
+text-align: left;
+margin: 10px;
+
+}
+#footer
+{
+    position: relative;
+    display: block;
+    height: 50vh;
+    top: 0px;
+    background-color: #252531;
+    color: white;
+
+}
+#footercontent1{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    top: 0px;
+    flex-direction: row;
+    
+    
+
+}
+.footercontent{
+    margin: 100px;
+    position: relative;
+    /* width: 100px; */
+    top: 0px;
+    text-align: center;
+    word-spacing: 5px;
+    height: 150px;
+    line-height: 30px;
+
+}
+#footercontent2
+{
+    position: relative;
+    display: inline;
+    width: 60px;
+    
+}
+#footercontent3
+{
+    position: relative;
+    display: inline;
+    width: 99px;
+    
+}
+#footercontent4
+{
+    position: relative;
+    display: inline;
+    width: 150px;
+}
+#footercontent5
+{
+    position: relative;
+    display: inline;
+    width: 104px;
+}
+footer{
+    color: white;
+    text-align: center;
+    display: block;
+    background-color: #484856;
+    position: relative;
+    padding: 13px;
+}
